@@ -1,0 +1,6 @@
+{
+  "name": "AI Resume Builder",
+  "description": "An intelligent resume and cover letter builder that uses the Gemini API to analyze job descriptions, parse existing CVs, and generate tailored content to help you land your next job.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
